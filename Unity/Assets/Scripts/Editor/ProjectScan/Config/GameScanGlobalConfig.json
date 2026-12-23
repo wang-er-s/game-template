@@ -1,0 +1,317 @@
+{
+  "IncludeDir": ["Assets"],
+  "IgnoreDir": ["Assets/Ignore"],
+  "RuleConfig": {
+    "Animation_ResampleCurve": {
+      "_id": "Animation_ResampleCurve",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Animation_Compression": {
+      "_id": "Animation_Compression",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Animation_HasScale": {
+      "_id": "Animation_HasScale",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Animation_StateLimit": {
+      "_id": "Animation_StateLimit",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": "30"
+    },
+    "Animation_OptimizeTransform": {
+      "_id": "Animation_OptimizeTransform",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Audio_DoubleChannels": {
+      "_id": "Audio_DoubleChannels",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Audio_Streaming": {
+      "_id": "Audio_Streaming",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Audio_OptimizeSampleRate": {
+      "_id": "Audio_OptimizeSampleRate",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Audio_Quality": {
+      "_id": "Audio_Quality",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Audio_Compress": {
+      "_id": "Audio_Compress",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Audio_DecompressOnLoad": {
+      "_id": "Audio_DecompressOnLoad",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Material_EmptyTex": {
+      "_id": "Material_EmptyTex",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Material_SameTex": {
+      "_id": "Material_SameTex",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Material_PureColorTex": {
+      "_id": "Material_PureColorTex",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Material_UselessTex": {
+      "_id": "Material_UselessTex",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Mesh_Uv2": {
+      "_id": "Mesh_Uv2",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Mesh_Uv34": {
+      "_id": "Mesh_Uv34",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Mesh_Normal": {
+      "_id": "Mesh_Normal",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Mesh_Tangent": {
+      "_id": "Mesh_Tangent",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Mesh_Color": {
+      "_id": "Mesh_Color",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Mesh_TriangleLimit": {
+      "_id": "Mesh_TriangleLimit",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": "500"
+    },
+    "Mesh_SameMesh": {
+      "_id": "Mesh_SameMesh",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Mesh_RW": {
+      "_id": "Mesh_RW",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "V_ideo_SizeLimit": {
+      "_id": "V_ideo_SizeLimit",
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": "512"
+    },
+    "Skin_MotionVector": {
+      "_id": "Skin_MotionVector",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Skin_TooManyBones": {
+      "_id": "Skin_TooManyBones",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": "50"
+    },
+    "Animator_TooManyState": {
+      "_id": "Animator_TooManyState",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Shader_ToolManyGlobalKWs": {
+      "_id": "Shader_ToolManyGlobalKWs",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": "10"
+    },
+    "Shader_ToolManyTexture": {
+      "_id": "Shader_ToolManyTexture",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": "3"
+    },
+    "Shader_TooManyVariants": {
+      "_id": "Shader_TooManyVariants",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": "100"
+    },
+    "Texture_Size": {
+      "_id": "Texture_Size",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": "512"
+    },
+    "Texture_RW": {
+      "_id": "Texture_RW",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Texture_WrapMode": {
+      "_id": "Texture_WrapMode",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Texture_TooManyTransparentPixels": {
+      "_id": "Texture_TooManyTransparentPixels",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": "0.5"
+    },
+    "Texture_FilterMode": {
+      "_id": "Texture_FilterMode",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Texture_Compression": {
+      "_id": "Texture_Compression",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Texture_PureColor": {
+      "_id": "Texture_PureColor",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Texture_AlphaAllOne": {
+      "_id": "Texture_AlphaAllOne",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "UI_TextWithOutline": {
+      "_id": "UI_TextWithOutline",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "UI_MipmapSprite": {
+      "_id": "UI_MipmapSprite",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "UI_RawImageAlphaAllZero": {
+      "_id": "UI_RawImageAlphaAllZero",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "UI_RawImageNullTex": {
+      "_id": "UI_RawImageNullTex",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "UI_TiledImage": {
+      "_id": "UI_TiledImage",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": ""
+    },
+    "Video_SizeLimit": {
+      "_id": "Video_SizeLimit",
+      "IsEnable": true,
+      "IncludeDir": [],
+      "IgnoreDir": [],
+      "Value": "512"
+    }
+  },
+  "MenuEnable": {
+    "GeneralSettingMenu": true,
+    "BasicResCheckMenu": true
+  }
+}

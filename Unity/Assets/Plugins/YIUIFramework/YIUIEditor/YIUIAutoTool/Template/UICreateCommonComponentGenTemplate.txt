@@ -1,0 +1,30 @@
+﻿using System;
+using UnityEngine;
+using YIUIFramework;
+using System.Collections.Generic;
+
+namespace ${Namespace}
+{
+${PanelViewEnum}
+    /// <summary>
+    /// 由YIUI工具自动创建 请勿修改
+    /// </summary>
+    [YIUI(EUICodeType.${CodeType})]
+    public partial class ${ClassName}Component: IAwake, IYIUIBind
+    {
+        public const string PkgName = "${PkgName}";
+        public const string ResName = "${ResName}";
+
+${Variables}
+
+        void IAwake.Awake()
+        {
+        }
+
+        void IYIUIBind.Bind()
+        {
+${UIBase}
+${UIBind}
+        }
+    }
+}

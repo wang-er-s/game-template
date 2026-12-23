@@ -1,0 +1,98 @@
+using System;
+
+namespace AIBridge.Editor
+{
+    /// <summary>
+    /// Command execution result returned to AI Code assistant
+    /// </summary>
+    [Serializable]
+    public class CommandResult
+    {
+        /// <summary>
+        /// Command ID (matches request ID)
+        /// </summary>
+        public string id;
+
+        /// <summary>
+        /// Whether command executed successfully
+        /// </summary>
+        public bool success;
+
+        /// <summary>
+        /// Result data (command-specific)
+        /// </summary>
+        public object data;
+
+        /// <summary>
+        /// Error message if failed
+        /// </summary>
+        public string error;
+
+        /// <summary>
+        /// Execution time in milliseconds
+        /// </summary>
+        public long executionTime;
+
+        /// <summary>
+        /// Create a successful result
+        /// </summary>
+        public static CommandResult Success(object data = null)
+        {
+            return SuccessWithId(null, data);
+        }
+        
+        public static CommandResult SuccessWithId(string id, object data = null)
+        {
+            return new CommandResult
+            {
+                id = id,
+                success = true,
+                data = data,
+                error = null
+            };
+        }
+
+        /// <summary>
+        /// Create a failed result
+        /// </summary>
+        public static CommandResult Failure(string error)
+        {
+            return FailureWithId(null, error, null);
+        }
+
+        public static CommandResult Failure(string error, object data)
+        {
+            return FailureWithId(null, error, data);
+        }
+
+        public static CommandResult FailureWithId(string id, string error)
+        {
+            return FailureWithId(id, error, null);
+        }
+
+        public static CommandResult FailureWithId(string id, string error, object data)
+        {
+            return new CommandResult
+            {
+                id = id,
+                success = false,
+                data = data,
+                error = error
+            };
+        }
+
+        /// <summary>
+        /// Create a failed result from exception
+        /// </summary>
+        public static CommandResult FromException(string id, Exception ex)
+        {
+            return new CommandResult
+            {
+                id = id,
+                success = false,
+                data = null,
+                error = $"{ex.GetType().Name}: {ex.Message}\n{ex.StackTrace}"
+            };
+        }
+    }
+}

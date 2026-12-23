@@ -1,0 +1,59 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <IsPackable>false</IsPackable>
+    <NoWarn>$(NoWarn);CS0649;CS0169</NoWarn>
+    <RootNamespace>PlayerDataStore.Tests</RootNamespace>
+    <AssemblyName>PlayerDataStore.Tests</AssemblyName>
+    <EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="NUnit" Version="4.3.2" />
+    <PackageReference Include="NUnit3TestAdapter" Version="5.0.0" />
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="4.0.1" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.CodeAnalysis.Workspaces.Common" Version="4.0.1" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Share.Analyzer">
+      <HintPath>..\..\Unity\Assets\Plugins\Share.Analyzer.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Share.SourceGenerator">
+      <HintPath>..\..\Unity\Assets\Plugins\Share.SourceGenerator.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Analyzer Include="..\..\Unity\Assets\Plugins\Share.SourceGenerator.dll" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\Unity\Assets\Scripts\Game\Module\**\*.cs"
+             Exclude="..\..\Unity\Assets\Scripts\Game\Module\**\*Config.cs;..\..\Unity\Assets\Scripts\Game\Module\**\*ConfigFactory.cs;..\..\Unity\Assets\Scripts\Game\Module\Rank\FakeRankDataProvider.cs;..\..\Unity\Assets\Scripts\Game\Module\Backpack\Events.cs"
+             Link="UnitySources\Module\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\..\Unity\Assets\Scripts\Game\Framework\TimeWheel\TimerInvokeType.cs" Link="UnitySources\Framework\TimeWheel\TimerInvokeType.cs" />
+    <Compile Include="..\..\Unity\Assets\Scripts\Game\Framework\TimeWheel\CycleBoundary.cs" Link="UnitySources\Framework\TimeWheel\CycleBoundary.cs" />
+    <Compile Include="..\..\Unity\Assets\Scripts\Game\Framework\TimeWheel\TimeWheelEvents.cs" Link="UnitySources\Framework\TimeWheel\TimeWheelEvents.cs" />
+    <Compile Include="..\..\Unity\Assets\Scripts\Game\Framework\TimeWheel\TimeWheelComponent.cs" Link="UnitySources\Framework\TimeWheel\TimeWheelComponent.cs" />
+    <Compile Include="..\..\Unity\Assets\Scripts\Game\Framework\TimeWheel\TimeWheelTimerHandler.cs" Link="UnitySources\Framework\TimeWheel\TimeWheelTimerHandler.cs" />
+    <Compile Include="..\..\Unity\Assets\Scripts\Game\Persistence\**\*.cs" Link="UnitySources\Persistence\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\..\Unity\Assets\Scripts\ThirdParty\ETTask\*.cs" Link="UnitySources\ETTask\%(Filename)%(Extension)" />
+    <Compile Include="..\..\Unity\Assets\Scripts\Core\Collection\IObservable.cs" Link="UnitySources\Collection\IObservable.cs" />
+    <Compile Include="..\..\Unity\Assets\Scripts\Core\Collection\ObservableProperty.cs" Link="UnitySources\Collection\ObservableProperty.cs" />
+    <Compile Include="..\..\Unity\Assets\Scripts\Core\Collection\ObservableList.cs" Link="UnitySources\Collection\ObservableList.cs" />
+    <Compile Include="..\..\Unity\Assets\Scripts\Core\Collection\ObservableDictionary.cs" Link="UnitySources\Collection\ObservableDictionary.cs" />
+    <Compile Include="..\..\Unity\Assets\Scripts\Game\Bootstrap\PlayerSessionBootstrap.cs" Link="UnitySources\Bootstrap\PlayerSessionBootstrap.cs" />
+    <Compile Include="*.cs" />
+  </ItemGroup>
+
+  <Target Name="AddCompilerGeneratedFilesMetadata" BeforeTargets="GetAssemblyAttributes">
+    <ItemGroup>
+      <AssemblyMetadata Include="CompilerGeneratedFilesOutputPath" Value="$([System.IO.Path]::GetFullPath('$(CompilerGeneratedFilesOutputPath)', '$(MSBuildProjectDirectory)'))" />
+    </ItemGroup>
+  </Target>
+</Project>

@@ -1,0 +1,72 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Diagnostics.CodeAnalysis;
+
+namespace ET
+{
+    public class ETCancellationToken
+    {
+        private HashSet<Action> actions = new();
+
+        public void Add(Action callback)
+        {
+            if (callback == null)
+            {
+                return;
+            }
+
+            if (this.actions == null)
+            {
+                try
+                {
+                    callback.Invoke();
+                }
+                catch (Exception e)
+                {
+                    ETTask.ExceptionHandler?.Invoke(e);
+                }
+
+                return;
+            }
+
+            this.actions.Add(callback);
+        }
+        
+        public void Remove(Action callback)
+        {
+            this.actions?.Remove(callback);
+        }
+
+        public bool IsDispose()
+        {
+            return this.actions == null;
+        }
+
+        public void Cancel()
+        {
+            if (this.actions == null)
+            {
+                return;
+            }
+
+            this.Invoke();
+        }
+
+        private void Invoke()
+        {
+            HashSet<Action> runActions = this.actions;
+            this.actions = null;
+            foreach (Action action in runActions)
+            {
+                try
+                {
+                    action.Invoke();
+                }
+                catch (Exception e)
+                {
+                    ETTask.ExceptionHandler?.Invoke(e);
+                }
+            }
+        }
+    }
+}

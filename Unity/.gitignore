@@ -1,0 +1,8 @@
+/Unity.ThirdParty.csproj
+/Unity.sln
+/Unity.sln.DotSettings.user
+Library/
+Bundles/
+Logs/
+obj/
+Temp/

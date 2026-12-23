@@ -1,0 +1,33 @@
+{
+    "name": "Unity.Editor",
+    "rootNamespace": "",
+    "references": [
+        "Unity.ThirdParty",
+        "Unity.Core",
+        "Unity.Loader",
+        "HybridCLR.Runtime",
+        "HybridCLR.Editor",
+        "YooAsset",
+        "Unity.Mathematics",
+        "Unity.Game",
+        "CatJson",
+        "UIEffect",
+        "YIUIFramework",
+        "YooAsset.Editor",
+        "Unity.TextMeshPro",
+        "Unity.TextMeshPro.Editor",
+        "com.bbbirder.directattribute"
+    ],
+    "includePlatforms": [
+        "Editor",
+        "XboxOne"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

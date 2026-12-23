@@ -1,0 +1,32 @@
+{
+    "name": "Unity.Game",
+    "rootNamespace": "ET",
+    "references": [
+        "Unity.ThirdParty",
+        "Unity.Core",
+        "Unity.Mathematics",
+        "MemoryPack",
+        "BBBirder.UnityVue",
+        "BBBirder.UnityInjection",
+        "com.bbbirder.directattribute",
+        "CatJson",
+        "UIEffect",
+        "YIUIFramework",
+        "UnityEngine.UI",
+        "IngameDebugConsole.Runtime",
+        "Unity.Loader",
+        "YooAsset",
+        "Unity.TextMeshPro",
+        "DOTween.Modules",
+        "DOTweenPro.Scripts"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

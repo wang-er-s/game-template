@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 53
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9273ff3f41d65c14e99236f70f1f06c7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  enabled: 1
+  autoInstallForRuntime: 1
+  loggerLevel: 2
+  EditorImplement: BBBirder.UnityInjection.Editor.EditorWeaveImplement, BBBirder.UnityInjection.Editor,
+    Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  RuntimeImplement: BBBirder.UnityInjection.WeavingFixImplement, BBBirder.UnityInjection,
+    Version=0.0.0.0, Culture=neutral, PublicKeyToken=null

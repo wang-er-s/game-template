@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Bridge Web Console</title>
+<link rel="stylesheet" href="style.css?v=20260820-3">
+</head>
+<body>
+
+<!-- ============ 视图 1：设备选择 ============ -->
+<div id="view-device-select" class="view">
+  <header class="app-header">
+    <div class="app-title">AI Bridge Web Console</div>
+    <div class="app-subtitle">Unity Editor 命令控制台 · 通过本地服务与 Unity 通信</div>
+  </header>
+
+  <div class="device-page">
+    <div class="device-cards">
+      <div class="device-card" data-device="editor" id="card-editor">
+        <div class="device-card-radio"></div>
+        <div class="device-card-title">Unity Editor</div>
+        <div class="device-card-desc">在编辑器进程中直接执行命令（Play / 输入 / 查询 / 截图等）</div>
+      </div>
+
+      <div class="device-card" data-device="player" id="card-player">
+        <div class="device-card-radio"></div>
+        <div class="device-card-title">Player（手机 / 模拟器）</div>
+        <div class="device-card-desc">命令经 Editor 转发到设备 Runtime（需安装 AIBridge Runtime Bridge）</div>
+        <div class="device-card-fields">
+          <label>IP 地址
+            <input type="text" id="player-ip" placeholder="192.168.1.100" spellcheck="false">
+          </label>
+          <label>端口
+            <input type="number" id="player-port" value="27182" min="1" max="65535">
+          </label>
+        </div>
+      </div>
+
+      <div class="device-card" data-device="relay" id="card-relay">
+        <div class="device-card-radio"></div>
+        <div class="device-card-title">中继手机（非局域网）</div>
+        <div class="device-card-desc">手机经公网中继服务器连接（服务器运行 Packages/AiBridge/Tools~/relay/relay-server.go）</div>
+        <div class="device-card-fields">
+          <label>服务器地址
+            <input type="text" id="relay-server" placeholder="http://1.2.3.4:8080" spellcheck="false">
+          </label>
+          <label>设备名
+            <input type="text" id="relay-device" placeholder="myPhone" spellcheck="false">
+          </label>
+          <label>设备密码
+            <input type="text" id="relay-password" placeholder="设备密码" spellcheck="false">
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <div class="device-actions">
+      <button id="btn-test-device" class="btn secondary">测试连接</button>
+      <button id="btn-enter-console" class="btn primary">进入控制台</button>
+    </div>
+    <div id="device-test-result" class="test-result"></div>
+  </div>
+</div>
+
+<!-- ============ 视图 2：主控制台（左右分屏） ============ -->
+<div id="view-console" class="view hidden">
+  <header class="app-header console-header">
+    <button id="btn-back-device" class="btn small">← 设备</button>
+    <div class="console-title">命令控制台</div>
+    <div id="console-device-badge" class="badge"></div>
+    <div class="header-spacer"></div>
+    <button id="btn-history" class="btn small">历史</button>
+  </header>
+
+
+  <div class="console-layout">
+    <aside class="command-list-panel">
+      <input id="command-search" type="text" placeholder="搜索命令..." spellcheck="false">
+      <div id="command-tree" class="command-tree"></div>
+    </aside>
+
+    <main class="command-detail-panel">
+      <div id="command-detail" class="command-detail">
+        <div class="placeholder">← 从左侧选择一个命令</div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<div id="view-history" class="view hidden">
+  <header class="app-header console-header">
+    <button id="btn-back-console" class="btn small">← 返回</button>
+    <div class="console-title">运行历史</div>
+    <div class="header-spacer"></div>
+  </header>
+  <div id="history-list" class="history-list"></div>
+</div>
+
+<script src="app.js?v=20260820-4"></script>
+</body>
+</html>

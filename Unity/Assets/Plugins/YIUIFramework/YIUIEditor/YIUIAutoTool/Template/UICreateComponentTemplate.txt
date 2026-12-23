@@ -1,0 +1,24 @@
+﻿using System;
+using UnityEngine;
+using YIUIFramework;
+using System.Collections.Generic;
+
+namespace ${Namespace}
+{
+    public partial class ${ClassName}Component: Entity, IYIUIInitialize, IYIUIOpen, IDestroy
+    {
+        void IYIUIInitialize.Init()
+        {
+        }
+        
+        async ETTask<bool> IYIUIOpen.OnOpen()
+        {
+            await ETTask.CompletedTask;
+            return true;
+        }
+        
+        void IDestroy.Destroy()
+        {
+        }
+    }
+}
