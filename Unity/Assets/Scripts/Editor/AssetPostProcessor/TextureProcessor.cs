@@ -10,7 +10,7 @@ public class TextureProcessor : AssetPostprocessor
     private void OnPreprocessTexture()
     {
         if (!CommonAssetProcessor.FirstImport(assetImporter)) return;
-        FormatTexture(assetImporter as TextureImporter);
+        FormatTexture(assetImporter as TextureImporter, reimport: false);
     }
 
     private static bool NeedRW(TextureImporter importer)
@@ -54,7 +54,7 @@ public class TextureProcessor : AssetPostprocessor
         }
     }
 
-    public static void FormatTexture(TextureImporter importer)
+    public static void FormatTexture(TextureImporter importer, bool reimport = true)
     {
         importer.isReadable = NeedRW(importer);
         importer.wrapMode = TextureWrapMode.Clamp;
@@ -100,6 +100,9 @@ public class TextureProcessor : AssetPostprocessor
             importer.SetPlatformTextureSettings(setting.Settings);
         }
 
-        importer.SaveAndReimport();
+        if (reimport)
+        {
+            importer.SaveAndReimport();
+        }
     }
 }
