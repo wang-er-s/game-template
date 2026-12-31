@@ -282,6 +282,7 @@ namespace IngameDebugConsole
 
             gameObject.SetLayerRecursively(LayerMask.NameToLayer("SceneLocked"));
             UnityEditor.Tools.lockedLayers |= 1 << LayerMask.NameToLayer("SceneLocked");
+            UnityEditor.SceneVisibilityManager.instance.Hide(gameObject, true);
 #endif
 			
             Application.logMessageReceivedThreaded += ReceivedLog;
